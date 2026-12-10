@@ -1,0 +1,5 @@
+    batch_id    | rows | unique_ids | bad_names | bad_coordinates | negative_population
+----------------+------+------------+-----------+-----------------+---------------------
+ berlin_2026_01 |  100 |        100 |         0 |               0 |                   0
+ berlin_2026_02 |  100 |        100 |         0 |               0 |                   0
+(2 rows)
